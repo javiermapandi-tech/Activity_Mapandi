@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary_light_blue">#5BA3D0</color>
+    <color name="primary_blue">#1E88E5</color>
+    <color name="primary_dark_navy">#0D47A1</color>
+    <color name="accent_purple">#6C3FA0</color>
+    <color name="accent_cyan">#00BCD4</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_dark">#424242</color>
+
+    <color name="gradient_start">#E3F2FD</color>
+    <color name="gradient_end">#BBDEFB</color>
+    <color name="bgStart">#E3F2FD</color>
+    <color name="bgEnd">#BBDEFB</color>
+</resources>

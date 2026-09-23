@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.4"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ic_hashtag_logo"
+            android:layout_width="84dp"
+            android:layout_height="75dp"
+            android:contentDescription="@string/app_logo_description"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_hashtag_logo" />
+
+        <LinearLayout
+            android:layout_width="153dp"
+            android:layout_height="129dp"
+            android:layout_marginEnd="12dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_margin="6dp"
+                android:contentDescription="@string/color_cyan"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_curly_line_cyan" />
+
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_margin="6dp"
+                android:contentDescription="@string/color_purple"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_curly_line_purple" />
+
+            <ImageView
+                android:layout_width="68dp"
+                android:layout_height="41dp"
+                android:layout_margin="6dp"
+                android:contentDescription="@string/color_light_blue"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_curly_line_light_blue" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.6"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_margin="6dp"
+            android:contentDescription="@string/color_dark_navy"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_curly_line_dark_navy" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:id="@+id/title_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/build_habits_title"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_dark_navy"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/subtitle_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/track_progress_subtitle"
+                    android:textSize="12sp"
+                    android:textColor="@color/gray_dark"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center" />
+
+                <Button
+                    android:id="@+id/superButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/get_started_btn"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:background="@drawable/button_background"
+                    android:backgroundTint="@color/primary_blue"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/superButton2"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/settings_btn"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:background="@drawable/button_background"
+                    android:backgroundTint="@color/accent_cyan"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/superButton3"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/about_btn"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:background="@drawable/button_background"
+                    android:backgroundTint="@color/primary_dark_navy" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <ImageView
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_margin="6dp"
+            android:contentDescription="@string/color_blue"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_curly_line_blue" />
+
+    </LinearLayout>
+
+</LinearLayout>
