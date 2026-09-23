@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Mapandi</string>
+    <string name="app_logo_description">Hashtag Logo</string>
+    <string name="build_habits_title">Build habits. Track progress.</string>
+    <string name="track_progress_subtitle">Start your journey to better habits today</string>
+    <string name="get_started_btn">Get Started</string>
+    <string name="settings_btn">Settings</string>
+    <string name="about_btn">About</string>
+    <string name="color_light_blue">Light Blue Color</string>
+    <string name="color_dark_navy">Dark Navy Color</string>
+    <string name="color_purple">Purple Color</string>
+    <string name="color_cyan">Cyan Color</string>
+    <string name="color_blue">Blue Color</string>
+</resources>
