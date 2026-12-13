@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615518767079",
+    "project_id": "android-mapandi",
+    "storage_bucket": "android-mapandi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615518767079:android:ee4eb4e0b73406854cdf42",
+        "android_client_info": {
+          "package_name": "com.example.android_mapandi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQzKC0v9rjoz-jFRcvEhzlUVswqf6zpuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
